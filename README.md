@@ -20,9 +20,6 @@ This repository contains five deep learning experiments implemented using Python
 - Scikit-learn
 - Google Colab
 
-## Efforts by 
-Divyanshi Shrivastava
-
 ## Repository Contents
 
 This repository includes:
@@ -31,4 +28,7 @@ This repository includes:
 - Performance evaluation metrics
 - Graphs and visualizations
 - Confusion matrices (where applicable)
+
+## Efforts by 
+Divyanshi Shrivastava
 
